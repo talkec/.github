@@ -20,11 +20,8 @@
   <a href="https://api.whatsapp.com/send/?phone=5930959747996" target="_blank">
     <img src="https://img.shields.io/badge/WhatsApp-10b981?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp Directo" />
   </a>
-  <a href="https://www.linkedin.com/company/talkec" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-1E7EB9?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZmZmZiI%2BPHBhdGggZD0iTTE5IDNhMiAyIDAgMCAxIDIgMnYxNGEyIDIgMCAwIDEtMiAySDVhMiAyIDAgMCAxLTItMlY1YTIgMiAwIDAgMSAyLTJoMTRtLS41IDE1LjV2LTUuM2EzLjI2IDMuMjYgMCAwIDAtMy4yNi0zLjI2Yy0uODUgMC0xLjg0LjUyLTIuMjggMS4zdi0xLjExaC0yLjc5djguMzdoMi43OXYtNC45M2MwLS43Ny42Mi0xLjQgMS4zOS0xLjRhMS40IDEuNCAwIDAgMSAxLjQgMS40djQuOTNoMi43NU02Ljg4IDguNTZhMS42OCAxLjY4IDAgMCAwIDEuNjgtMS42OGMwLS45My0uNzUtMS42OS0xLjY4LTEuNjlhMS42OSAxLjY5IDAgMCAwLTEuNjkgMS42OWMwIC45My43NiAxLjY4IDEuNjkgMS42OG0xLjM5IDkuOTR2LTguMzdINS41djguMzdoMi43N3oiLz48L3N2Zz4%3D" alt="LinkedIn Talkec" />
-  </a>
-  <a href="https://www.instagram.com/talkec" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-0f2942?style=for-the-badge&logo=instagram&logoColor=38aae7" alt="Instagram Talkec" />
+  <a href="https://www.instagram.com/talkec.tech" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-%40talkec.tech-1E7EB9?style=for-the-badge&labelColor=0f2942&logo=instagram&logoColor=38aae7" alt="Instagram @talkec.tech" />
   </a>
 </p>
 
@@ -230,17 +227,8 @@ Construimos sistemas distribuidos de alto rendimiento con herramientas modernas 
   <a href="mailto:davis.vargas@talkec.tech">
     <img src="https://img.shields.io/badge/Email-davis.vargas%40talkec.tech-38aae7?style=for-the-badge&labelColor=0f2942&logo=gmail&logoColor=white" alt="Email davis.vargas@talkec.tech" />
   </a>
-</p>
-
-<p>
-  <a href="https://www.linkedin.com/company/talkec" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0f2942?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzM4YWFlNyI%2BPHBhdGggZD0iTTE5IDNhMiAyIDAgMCAxIDIgMnYxNGEyIDIgMCAwIDEtMiAySDVhMiAyIDAgMCAxLTItMlY1YTIgMiAwIDAgMSAyLTJoMTRtLS41IDE1LjV2LTUuM2EzLjI2IDMuMjYgMCAwIDAtMy4yNi0zLjI2Yy0uODUgMC0xLjg0LjUyLTIuMjggMS4zdi0xLjExaC0yLjc5djguMzdoMi43OXYtNC45M2MwLS43Ny42Mi0xLjQgMS4zOS0xLjRhMS40IDEuNCAwIDAgMSAxLjQgMS40djQuOTNoMi43NU02Ljg4IDguNTZhMS42OCAxLjY4IDAgMCAwIDEuNjgtMS42OGMwLS45My0uNzUtMS42OS0xLjY4LTEuNjlhMS42OSAxLjY5IDAgMCAwLTEuNjkgMS42OWMwIC45My43NiAxLjY4IDEuNjkgMS42OG0xLjM5IDkuOTR2LTguMzdINS41djguMzdoMi43N3oiLz48L3N2Zz4%3D" alt="LinkedIn" />
-  </a>
-  <a href="https://www.instagram.com/talkec" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-0f2942?style=for-the-badge&logo=instagram&logoColor=38aae7" alt="Instagram" />
-  </a>
-  <a href="https://twitter.com/talkec" target="_blank">
-    <img src="https://img.shields.io/badge/X-0f2942?style=for-the-badge&logo=x&logoColor=white" alt="X (Twitter)" />
+  <a href="https://www.instagram.com/talkec.tech" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-%40talkec.tech-1E7EB9?style=for-the-badge&labelColor=0f2942&logo=instagram&logoColor=38aae7" alt="Instagram @talkec.tech" />
   </a>
 </p>
 
